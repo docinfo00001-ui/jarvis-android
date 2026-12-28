@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="accessibility_service_label">JARVIS UI Assistant</string>
+    <string name="accessibility_service_description">Allows JARVIS to read visible screen structure and perform owner-authorized clicks, scrolling, and text entry across supported apps.</string>
+    <string name="notification_listener_label">JARVIS Notification Reader</string>
+    <string name="channel_service_name">JARVIS Assistant Service</string>
+    <string name="channel_service_desc">Persistent status notification while JARVIS background service is active.</string>
+    <string name="channel_alerts_name">JARVIS Task Alerts</string>
+    <string name="channel_alerts_desc">Confirmation prompts and task completion updates.</string>
+</resources>

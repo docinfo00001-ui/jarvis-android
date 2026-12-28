@@ -1,0 +1,12 @@
+<resources>
+    <color name="jarvis_bg">#0B1220</color>
+    <color name="jarvis_surface">#121C30</color>
+    <color name="jarvis_surface_alt">#18253F</color>
+    <color name="jarvis_accent">#22D3EE</color>
+    <color name="jarvis_accent_dark">#0891B2</color>
+    <color name="jarvis_text">#F1F5F9</color>
+    <color name="jarvis_text_muted">#94A3B8</color>
+    <color name="jarvis_danger">#F43F5E</color>
+    <color name="jarvis_success">#10B981</color>
+    <color name="jarvis_warning">#F59E0B</color>
+</resources>
